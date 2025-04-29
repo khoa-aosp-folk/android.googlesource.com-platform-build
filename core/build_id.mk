@@ -18,4 +18,10 @@
 # (like "CRB01").  It must be a single word, and is
 # capitalized by convention.
 
+<<<<<<< HEAD   (6814f2 Merge "Version bump to AH1A.250427.002 [core/build_id.mk]" i)
 BUILD_ID=AH1A.250427.002
+||||||| BASE
+BUILD_ID=AH1A.250427.001
+=======
+BUILD_ID=AH1A.250427.001.A1
+>>>>>>> BRANCH (d57b94 Merge "Version bump to AH1A.250427.001.A1 [core/build_id.mk])
