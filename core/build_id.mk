@@ -18,4 +18,10 @@
 # (like "CRB01").  It must be a single word, and is
 # capitalized by convention.
 
+<<<<<<< HEAD   (d81d4cbba6827a7a6e3bee7c79d5ac5b62597bf2 Merge "Merge empty history for sparse-9203117-L3300000095697)
 export BUILD_ID=PVS1.180830.001.A1
+||||||| BASE
+BUILD_ID=ANDROIDX
+=======
+BUILD_ID=AXF8.240725.011
+>>>>>>> BRANCH (d608d3388de491bcd73e6386c18f533a80c94843 Merge "Merge cherrypicks of ['android-review.googlesource.co)
