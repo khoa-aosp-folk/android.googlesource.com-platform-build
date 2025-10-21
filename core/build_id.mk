@@ -18,4 +18,10 @@
 # (like "CRB01").  It must be a single word, and is
 # capitalized by convention.
 
+<<<<<<< HEAD   (6248bb0ea6388a446b0ff43e4f0a139bf96e5517 Merge "[coastguard skipped] Merge sparse cherrypicks from sp)
 BUILD_ID=AH1A.251016.001
+||||||| BASE   (49195add285c0f068a423e323d5e184c04c84f2e Merge "Version bump to AH1A.251010.001.A2 [core/build_id.mk])
+BUILD_ID=AH1A.251010.001.A2
+=======
+BUILD_ID=AH1A.251010.001.A3
+>>>>>>> BRANCH (df85a2ce0fe0ca1db007e09f2888acb3e4fc80d3 Merge "Version bump to AH1A.251010.001.A3 [core/build_id.mk])
