@@ -1,7 +1,7 @@
 DEX_PREOPT_CONFIG := $(SOONG_OUT_DIR)/dexpreopt${COVERAGE_SUFFIX}.config
 
-ENABLE_PREOPT := true
-ENABLE_PREOPT_BOOT_IMAGES := true
+ENABLE_PREOPT := false # disable
+ENABLE_PREOPT_BOOT_IMAGES := false # disable
 ifneq (true,$(filter true,$(WITH_DEXPREOPT)))
   # Disable dexpreopt for libraries/apps and for boot images.
   ENABLE_PREOPT :=
